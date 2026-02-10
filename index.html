@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Santhosh Kumar A - 3D Space Portfolio">
+    <title>Santhosh Kumar A | Galactic Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 3D Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div id="cursor"></div>
+    <div id="cursor-blur"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">SK<span class="dot">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Mission Control</a></li>
+            <li><a href="#about">Log</a></li>
+            <li><a href="#skills">Systems</a></li>
+            <li><a href="#contact">Signal</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <!-- Main Content Wrapper for Parallax -->
+    <main id="main-content">
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content" data-speed="0.5">
+                <div class="badge">Future AI Architect</div>
+                <h1>Santhosh <span class="highlight">Kumar A</span></h1>
+                <h2 class="typing-container">Pursuing B.Tech in <span id="typewriter"></span></h2>
+                <p>Exploring the cosmos of Artificial Intelligence & Machine Learning at Crescent & NIAT.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-primary">Initialize Contact <i class="fa-solid fa-rocket"></i></a>
+                    <a href="#about" class="btn btn-outline">View Mission Data</a>
+                </div>
+            </div>
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator">
+                <span>Explore</span>
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title" data-speed="0.2">Mission <span class="highlight">Log</span></h2>
+                <div class="mission-briefing glass-panel" style="margin-bottom: 3rem; text-align: left;">
+                    <p>Hi, I’m Santhosh Kumar, an aspiring engineering student with a strong interest in technology and problem-solving. I’m currently focused on building a solid foundation in programming, computer science concepts, and real-world applications of software development.</p>
+                    <br>
+                    <p>I enjoy learning by doing—working on projects, exploring new tools, and continuously improving my skills. My goal is to become a skilled engineer who can build impactful, efficient, and user-friendly solutions.</p>
+                    <br>
+                    <p>I believe in consistency, curiosity, and growth, and I’m always eager to take on new challenges that help me learn and evolve.</p>
+                </div>
+                <div class="about-grid">
+                    <div class="card-3d" data-tilt>
+                        <div class="card-content">
+                            <i class="fa-solid fa-user-astronaut icon"></i>
+                            <h3>Pilot Profile</h3>
+                            <p>First-year B.Tech Student</p>
+                            <p class="highlight">Santhosh Kumar A</p>
+                        </div>
+                    </div>
+                    <div class="card-3d" data-tilt>
+                        <div class="card-content">
+                            <i class="fa-solid fa-graduation-cap icon"></i>
+                            <h3>Academy</h3>
+                            <p>NIAT Crescent College</p>
+                            <p>First Year • <span class="highlight">CGPA: 7.7</span></p>
+                        </div>
+                    </div>
+                    <div class="card-3d" data-tilt>
+                        <div class="card-content">
+                            <i class="fa-solid fa-meteor icon"></i>
+                            <h3>Objective</h3>
+                            <p>To engineer intelligent systems that propel humanity forward.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">Ship <span class="highlight">Systems</span></h2>
+                <div class="skills-wrapper">
+                    
+                    <div class="skill-category glass-panel">
+                        <h3>Core Engines</h3>
+                        <div class="skill-bar">
+                            <span>Python</span>
+                            <div class="progress-bar"><div class="progress" style="width: 85%"></div></div>
+                        </div>
+                        <div class="skill-bar">
+                            <span>Java</span>
+                            <div class="progress-bar"><div class="progress" style="width: 70%"></div></div>
+                        </div>
+                        <div class="skill-bar">
+                            <span>C++</span>
+                            <div class="progress-bar"><div class="progress" style="width: 65%"></div></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-panel">
+                        <h3>Navigation (Web)</h3>
+                        <div class="skill-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>React (Loading...)</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-panel">
+                        <h3>AI Modules</h3>
+                        <div class="skill-tags">
+                            <span>Machine Learning</span>
+                            <span>Neural Networks</span>
+                            <span>Data Science</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Establish <span class="highlight">Link</span></h2>
+                <div class="contact-wrapper glass-panel">
+                    <form class="contact-form" onsubmit="event.preventDefault(); alert('Transmission Sent!');">
+                        <div class="input-group">
+                            <input type="text" required>
+                            <label>Designation (Name)</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" required>
+                            <label>Frequency (Email)</label>
+                        </div>
+                        <div class="input-group">
+                            <textarea rows="5" required></textarea>
+                            <label>Message Payload</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Transmit <i class="fa-solid fa-satellite-dish"></i></button>
+                    </form>
+                    <div class="social-orbit">
+                        <a href="#" class="planet-link" style="--i:0"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="planet-link" style="--i:1"><i class="fa-brands fa-github"></i></a>
+                        <a href="#" class="planet-link" style="--i:2"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Star Date 2026. Santhosh Kumar A. <span class="fade">End of Transmission.</span></p>
+        </footer>
+    </main>
+
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Tilt.js for 3D Cards -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
